@@ -15,3 +15,7 @@ To compare performance of these implementation I ran a simple benchmark (note, I
 | LibSass   | 0m0.543s                                      |
 | grass     | 0m0.814s                                      |
 | rsass     | Error: Undefined variable: "$variable-prefix" |
+
+Another idea would be to bundle the Dart VM with the Dart Sass implementation. The Dart implementation in the Dart VM seems quite a bit faster: https://stackoverflow.com/a/56422541
+
+![Sass compile performance](https://i.stack.imgur.com/RzIiL.png)
